@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="la">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genesis - Capitulum IV</title>
+    
+    <style type="text/css">
+        /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
+        *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='reset'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button, [role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]{display:none}
+        .mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-10{margin-bottom:2.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+        .block{display:block}.h-screen{height:100vh}.w-80{width:20rem}
+        .overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}
+        .border-b-2{border-bottom-width:2px}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity))}
+        .bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity))}
+        .bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity))}
+        .bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}
+        .p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.pb-5{padding-bottom:1.25rem}
+        .text-center{text-align:center}.text-justify{text-align:justify}
+        .text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}
+        .text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}
+        .font-bold{font-weight:700}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}
+        .text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity))}
+        .text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity))}
+        .text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity))}
+        .text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity))}
+        .shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;-webkit-backdrop-filter:backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+        .space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}
+        .space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}
+        @media (min-width:1024px){.lg\:p-12{padding:3rem}}
+
+        /* --- Estilos Personalizados --- */
+        body{background-color:#f3f0e9;font-family:'Helvetica Neue',Arial,sans-serif;color:#4a4a4a}
+        .textum-classicum{font-family:'Georgia','Times New Roman',serif}
+        .verbum, .oratio{cursor:pointer;transition:background-color .2s ease-in-out, box-shadow .2s ease-in-out;}
+        .oratio:hover{background-color:#e0d8c7}.verbum:hover{background-color:#ede6d6}
+        .activus{background-color:#cbbca7!important;font-weight:700}
+        
+        /* --- LAYOUT ESTÁTICO --- */
+        .main-layout { display: grid; grid-template-columns: 22rem 1fr; gap: 2rem; padding: 2rem; }
+        #marginalia-sinistra { position: sticky; top: 2rem; height: calc(100vh - 4rem); }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <div class="main-layout">
+        <!-- Panel de Análisis (siempre visible) -->
+        <aside id="marginalia-sinistra" class="w-80 bg-white shadow-xl p-6 rounded-lg overflow-y-auto">
+            <div id="marginalia-contentus">
+                <!-- El contenido de análisis y traducción se insertará aquí dinámicamente -->
+            </div>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main>
+            <header class="text-center mb-10 border-b-2 border-stone-300 pb-5">
+                <!-- Título y subtítulo principal -->
+                <h1 class="text-5xl textum-classicum text-gray-800">Genesis</h1>
+                <h2 class="text-2xl text-gray-600 mt-2">Capitulum IV</h2>
+            </header>
+            
+            <div id="paragrafus-contentus" class="textum-classicum text-xl leading-relaxed text-justify bg-white p-8 lg:p-12 rounded-lg shadow-lg">
+                <!-- El parágrafo interactivo se generará aquí a partir de los datos de JavaScript -->
+            </div>
+            
+            <footer class="text-center mt-6 text-sm text-gray-500">
+                <p><i>點擊單詞查看分析。點擊整個句子查看翻譯。</i></p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        // =========================================================================================
+        // === INICIO DE LA ZONA DE DATOS ===
+        // Se ha eliminado 'analysis_syntactica' de cada oración.
+        // =========================================================================================
+        const paragrafus = {
+            id: 4,
+            orationes: [
+                {
+                    id_orationis: 'o1',
+                    textus_latinus: "1. Adam vero cognovit uxorem suam Hevam, quae concepit et peperit Cain, dicens: Possedi hominem per Deum.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 亞當和他妻子夏娃同房，夏娃就懷孕，生了該隱，便說：我藉著神得了一個男子。' },
+                    verba: [
+                        { id_verbi: 'v1_1', terminus: 'Adam', analysis_morphologicus: '專有名詞 (Adam)，不變格', significationes: { zh: '亞當' } },
+                        { id_verbi: 'v1_2', terminus: 'vero', analysis_morphologicus: '副詞', significationes: { zh: '然而，確實' } },
+                        { id_verbi: 'v1_3', terminus: 'cognovit', analysis_morphologicus: '動詞 (cognōscō, cognōscere, cognōvī, cognitum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '認識，同房' } },
+                        { id_verbi: 'v1_4', terminus: 'uxorem', analysis_morphologicus: '名詞 (uxor, uxōris)，賓格，陰性，單數，第三變格法', significationes: { zh: '妻子' } },
+                        { id_verbi: 'v1_5', terminus: 'suam', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，陰性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v1_6', terminus: 'Hevam', analysis_morphologicus: '專有名詞 (Heva, Hevae)，賓格，陰性，單數，第一變格法', significationes: { zh: '夏娃' } },
+                        { id_verbi: 'v1_7', terminus: 'quae', analysis_morphologicus: '關係代名詞，主格，陰性，單數', significationes: { zh: '她' } },
+                        { id_verbi: 'v1_8', terminus: 'concepit', analysis_morphologicus: '動詞 (concipiō, concipere, concēpī, conceptum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '懷孕' } },
+                        { id_verbi: 'v1_9', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v1_10', terminus: 'peperit', analysis_morphologicus: '動詞 (pariō, parere, peperī, partum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生下' } },
+                        { id_verbi: 'v1_11', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，賓格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v1_12', terminus: 'dicens', analysis_morphologicus: '動詞 (dīcō, dīcere, dīxī, dictum)，現在分詞，主格，陰性，單數', significationes: { zh: '說著' } },
+                        { id_verbi: 'v1_13', terminus: 'Possedi', analysis_morphologicus: '動詞 (possideō, possidēre, possēdī, possessum)，第一人稱單數，直陳式完成時，主動語態', significationes: { zh: '我得到了' } },
+                        { id_verbi: 'v1_14', terminus: 'hominem', analysis_morphologicus: '名詞 (homō, hominis)，賓格，陽性，單數，第三變格法', significationes: { zh: '一個人' } },
+                        { id_verbi: 'v1_15', terminus: 'per', analysis_morphologicus: '賓格介詞', significationes: { zh: '藉著' } },
+                        { id_verbi: 'v1_16', terminus: 'Deum', analysis_morphologicus: '名詞 (Deus, Deī)，賓格，陽性，單數，第二變格法', significationes: { zh: '神' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o2',
+                    textus_latinus: "2. Rursumque peperit fratrem ejus Abel. Fuit autem Abel pastor ovium, et Cain agricola.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 她又生了該隱的兄弟亞伯。亞伯是牧羊的，該隱是種地的。' },
+                    verba: [
+                        { id_verbi: 'v2_1', terminus: 'Rursumque', analysis_morphologicus: '由 Rursum (副詞 - 再一次) 和 -que (並列連接詞 - 和) 組成', significationes: { zh: '又' } },
+                        { id_verbi: 'v2_2', terminus: 'peperit', analysis_morphologicus: '動詞 (pariō, parere, peperī, partum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生下' } },
+                        { id_verbi: 'v2_3', terminus: 'fratrem', analysis_morphologicus: '名詞 (frāter, frātris)，賓格，陽性，單數，第三變格法', significationes: { zh: '兄弟' } },
+                        { id_verbi: 'v2_4', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v2_5', terminus: 'Abel', analysis_morphologicus: '專有名詞 (Abel)，賓格/主格，陽性，單數 (不變格)', significationes: { zh: '亞伯' } },
+                        { id_verbi: 'v2_6', terminus: 'Fuit', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式完成時', significationes: { zh: '是' } },
+                        { id_verbi: 'v2_7', terminus: 'autem', analysis_morphologicus: '轉折連接詞', significationes: { zh: '然而' } },
+                        { id_verbi: 'v2_8', terminus: 'pastor', analysis_morphologicus: '名詞 (pāstor, pāstōris)，主格，陽性，單數，第三變格法', significationes: { zh: '牧羊人' } },
+                        { id_verbi: 'v2_9', terminus: 'ovium', analysis_morphologicus: '名詞 (ovis, ovis)，屬格，陰性，複數，第三變格法', significationes: { zh: '羊的' } },
+                        { id_verbi: 'v2_10', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v2_11', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v2_12', terminus: 'agricola', analysis_morphologicus: '名詞 (agricola, agricolae)，主格，陽性，單數，第一變格法', significationes: { zh: '農夫' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o3',
+                    textus_latinus: "3. Factum est autem post multos dies ut offerret Cain de fructibus terrae munera Domino.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 過了些日子，該隱拿地裡的出產為供物獻給主。' },
+                    verba: [
+                        { id_verbi: 'v3_1', terminus: 'Factum est', analysis_morphologicus: '動詞 (fīō, fierī, factus sum)，第三人稱單數，直陳式完成時，被動語態', significationes: { zh: '發生了' } },
+                        { id_verbi: 'v3_2', terminus: 'autem', analysis_morphologicus: '轉折連接詞', significationes: { zh: '然而' } },
+                        { id_verbi: 'v3_3', terminus: 'post', analysis_morphologicus: '賓格介詞', significationes: { zh: '在...之後' } },
+                        { id_verbi: 'v3_4', terminus: 'multos', analysis_morphologicus: '形容詞 (multus, multa, multum)，賓格，陽性，複數', significationes: { zh: '許多' } },
+                        { id_verbi: 'v3_5', terminus: 'dies', analysis_morphologicus: '名詞 (diēs, diēī)，賓格，陽性，複數，第五變格法', significationes: { zh: '日子' } },
+                        { id_verbi: 'v3_6', terminus: 'ut', analysis_morphologicus: '從屬連接詞', significationes: { zh: '以致於' } },
+                        { id_verbi: 'v3_7', terminus: 'offerret', analysis_morphologicus: '動詞 (offerō, offerre, obtulī, oblātum)，第三人稱單數，虛擬式未完成時，主動語態', significationes: { zh: '獻上' } },
+                        { id_verbi: 'v3_8', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v3_9', terminus: 'de', analysis_morphologicus: '奪格介詞', significationes: { zh: '從...之中' } },
+                        { id_verbi: 'v3_10', terminus: 'fructibus', analysis_morphologicus: '名詞 (frūctus, frūctūs)，奪格，陽性，複數，第四變格法', significationes: { zh: '果實' } },
+                        { id_verbi: 'v3_11', terminus: 'terrae', analysis_morphologicus: '名詞 (terra, terrae)，屬格，陰性，單數，第一變格法', significationes: { zh: '土地的' } },
+                        { id_verbi: 'v3_12', terminus: 'munera', analysis_morphologicus: '名詞 (mūnus, mūneris)，賓格，中性，複數，第三變格法', significationes: { zh: '禮物' } },
+                        { id_verbi: 'v3_13', terminus: 'Domino', analysis_morphologicus: '名詞 (Dominus, Dominī)，與格，陽性，單數，第二變格法', significationes: { zh: '給主' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o4',
+                    textus_latinus: "4. Abel quoque obtulit de primogenitis gregis sui, et de adipibus eorum: et respexit Dominus ad Abel, et ad munera ejus.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 亞伯也將他羊群中頭生的和羊的脂油獻上。主看中了亞伯和他的供物。' },
+                    verba: [
+                        { id_verbi: 'v4_1', terminus: 'Abel', analysis_morphologicus: '專有名詞 (Abel)，主格/賓格，陽性，單數 (不變格)', significationes: { zh: '亞伯' } },
+                        { id_verbi: 'v4_2', terminus: 'quoque', analysis_morphologicus: '副詞', significationes: { zh: '也' } },
+                        { id_verbi: 'v4_3', terminus: 'obtulit', analysis_morphologicus: '動詞 (offerō, offerre, obtulī, oblātum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '獻上' } },
+                        { id_verbi: 'v4_4', terminus: 'de', analysis_morphologicus: '奪格介詞', significationes: { zh: '從...之中' } },
+                        { id_verbi: 'v4_5', terminus: 'primogenitis', analysis_morphologicus: '名詞 (prīmōgenitus, -ī)，奪格，陽性/中性，複數，第二變格法', significationes: { zh: '頭生的' } },
+                        { id_verbi: 'v4_6', terminus: 'gregis', analysis_morphologicus: '名詞 (grex, gregis)，屬格，陽性，單數，第三變格法', significationes: { zh: '羊群的' } },
+                        { id_verbi: 'v4_7', terminus: 'sui', analysis_morphologicus: '物主代名詞 (suus, sua, suum)，屬格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v4_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v4_9', terminus: 'adipibus', analysis_morphologicus: '名詞 (adeps, adipis)，奪格，陽性/陰性，複數，第三變格法', significationes: { zh: '脂肪' } },
+                        { id_verbi: 'v4_10', terminus: 'eorum', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性/中性，複數', significationes: { zh: '牠們的' } },
+                        { id_verbi: 'v4_11', terminus: 'respexit', analysis_morphologicus: '動詞 (respiciō, respicere, respexī, respectum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '看中，垂顧' } },
+                        { id_verbi: 'v4_12', terminus: 'Dominus', analysis_morphologicus: '名詞 (Dominus, Dominī)，主格，陽性，單數，第二變格法', significationes: { zh: '主' } },
+                        { id_verbi: 'v4_13', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '向著' } },
+                        { id_verbi: 'v4_14', terminus: 'munera', analysis_morphologicus: '名詞 (mūnus, mūneris)，賓格，中性，複數，第三變格法', significationes: { zh: '禮物' } },
+                        { id_verbi: 'v4_15', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性，單數', significationes: { zh: '他的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o5',
+                    textus_latinus: "5. Ad Cain vero, et ad munera illius non respexit: iratusque est Cain vehementer, et concidit vultus ejus.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 只是看不中該隱和他的供物。該隱就大大地發怒，變了臉色。' },
+                    verba: [
+                        { id_verbi: 'v5_1', terminus: 'Ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '向著' } },
+                        { id_verbi: 'v5_2', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，賓格/主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v5_3', terminus: 'vero', analysis_morphologicus: '副詞', significationes: { zh: '然而' } },
+                        { id_verbi: 'v5_4', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v5_5', terminus: 'munera', analysis_morphologicus: '名詞 (mūnus, mūneris)，賓格，中性，複數，第三變格法', significationes: { zh: '禮物' } },
+                        { id_verbi: 'v5_6', terminus: 'illius', analysis_morphologicus: '指示代名詞 (ille, illa, illud)，屬格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v5_7', terminus: 'non', analysis_morphologicus: '否定副詞', significationes: { zh: '不' } },
+                        { id_verbi: 'v5_8', terminus: 'respexit', analysis_morphologicus: '動詞 (respiciō, respicere, respexī, respectum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '看中，垂顧' } },
+                        { id_verbi: 'v5_9', terminus: 'iratusque', analysis_morphologicus: '由 īrātus (動詞完成分詞，作形容詞用 - 憤怒的) 和 -que (並列連接詞 - 和) 組成', significationes: { zh: '就發怒' } },
+                        { id_verbi: 'v5_10', terminus: 'est', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式現在時', significationes: { zh: '是' } },
+                        { id_verbi: 'v5_11', terminus: 'vehementer', analysis_morphologicus: '副詞', significationes: { zh: '非常地' } },
+                        { id_verbi: 'v5_12', terminus: 'concidit', analysis_morphologicus: '動詞 (concidō, concidere, concidī)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '變了臉色，垂下' } },
+                        { id_verbi: 'v5_13', terminus: 'vultus', analysis_morphologicus: '名詞 (vultus, vultūs)，主格，陽性，單數，第四變格法', significationes: { zh: '臉色' } },
+                        { id_verbi: 'v5_14', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性，單數', significationes: { zh: '他的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o6',
+                    textus_latinus: "6. Dixitque Dominus ad eum: Quare iratus es? et cur concidit facies tua?",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 主對該隱說：你為什麼發怒呢？你為什麼變了臉色呢？' },
+                    verba: [
+                        { id_verbi: 'v6_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (動詞 dīcō 的第三人稱單數完成時 - 說) 和 -que (並列連接詞 - 和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v6_2', terminus: 'Dominus', analysis_morphologicus: '名詞 (Dominus, Dominī)，主格，陽性，單數，第二變格法', significationes: { zh: '主' } },
+                        { id_verbi: 'v6_3', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '對' } },
+                        { id_verbi: 'v6_4', terminus: 'eum', analysis_morphologicus: '人稱代名詞 (is, ea, id)，賓格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v6_5', terminus: 'Quare', analysis_morphologicus: '疑問副詞', significationes: { zh: '為什麼？' } },
+                        { id_verbi: 'v6_6', terminus: 'iratus', analysis_morphologicus: '形容詞 (īrātus, -a, -um)，主格，陽性，單數', significationes: { zh: '憤怒的' } },
+                        { id_verbi: 'v6_7', terminus: 'es', analysis_morphologicus: '動詞 (sum, esse, fuī)，第二人稱單數，直陳式現在時', significationes: { zh: '你是' } },
+                        { id_verbi: 'v6_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v6_9', terminus: 'cur', analysis_morphologicus: '疑問副詞', significationes: { zh: '為什麼？' } },
+                        { id_verbi: 'v6_10', terminus: 'concidit', analysis_morphologicus: '動詞 (concidō, concidere, concidī)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '變了臉色，垂下' } },
+                        { id_verbi: 'v6_11', terminus: 'facies', analysis_morphologicus: '名詞 (faciēs, faciēī)，主格，陰性，單數，第五變格法', significationes: { zh: '臉' } },
+                        { id_verbi: 'v6_12', terminus: 'tua', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，主格，陰性，單數', significationes: { zh: '你的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o7',
+                    textus_latinus: "7. nonne si bene egeris, recipies: sin autem male, statim in foribus peccatum aderit? sed sub te erit appetitus ejus, et tu dominaberis illius.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 你若行得好，豈不蒙悅納？你若行得不好，罪就伏在門前。它必戀慕你，你却要制伏它。' },
+                    verba: [
+                        { id_verbi: 'v7_1', terminus: 'nonne', analysis_morphologicus: '疑問詞', significationes: { zh: '不是嗎？' } },
+                        { id_verbi: 'v7_2', terminus: 'si', analysis_morphologicus: '條件連接詞', significationes: { zh: '如果' } },
+                        { id_verbi: 'v7_3', terminus: 'bene', analysis_morphologicus: '副詞', significationes: { zh: '好' } },
+                        { id_verbi: 'v7_4', terminus: 'egeris', analysis_morphologicus: '動詞 (agō, agere, ēgī, āctum)，第二人稱單數，直陳式將來完成時，主動語態', significationes: { zh: '你若行' } },
+                        { id_verbi: 'v7_5', terminus: 'recipies', analysis_morphologicus: '動詞 (recipiō, recipere, recēpī, receptum)，第二人稱單數，直陳式將來時，主動語態', significationes: { zh: '你必蒙悅納' } },
+                        { id_verbi: 'v7_6', terminus: 'sin', analysis_morphologicus: '條件連接詞', significationes: { zh: '如果...不' } },
+                        { id_verbi: 'v7_7', terminus: 'autem', analysis_morphologicus: '轉折連接詞', significationes: { zh: '然而' } },
+                        { id_verbi: 'v7_8', terminus: 'male', analysis_morphologicus: '副詞', significationes: { zh: '不好' } },
+                        { id_verbi: 'v7_9', terminus: 'statim', analysis_morphologicus: '副詞', significationes: { zh: '立刻' } },
+                        { id_verbi: 'v7_10', terminus: 'in', analysis_morphologicus: '奪格/賓格介詞。此處為奪格', significationes: { zh: '在' } },
+                        { id_verbi: 'v7_11', terminus: 'foribus', analysis_morphologicus: '名詞 (foris, foris)，奪格，陰性，複數，第三變格法', significationes: { zh: '門口' } },
+                        { id_verbi: 'v7_12', terminus: 'peccatum', analysis_morphologicus: '名詞 (peccātum, -ī)，主格，中性，單數，第二變格法', significationes: { zh: '罪' } },
+                        { id_verbi: 'v7_13', terminus: 'aderit', analysis_morphologicus: '動詞 (adsum, adesse, adfuī)，第三人稱單數，直陳式將來時', significationes: { zh: '將在' } },
+                        { id_verbi: 'v7_14', terminus: 'sed', analysis_morphologicus: '轉折連接詞', significationes: { zh: '但' } },
+                        { id_verbi: 'v7_15', terminus: 'sub', analysis_morphologicus: '賓格/奪格介詞。此處為賓格', significationes: { zh: '在...之下' } },
+                        { id_verbi: 'v7_16', terminus: 'te', analysis_morphologicus: '人稱代名詞 (tū)，賓格', significationes: { zh: '你' } },
+                        { id_verbi: 'v7_17', terminus: 'erit', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式將來時', significationes: { zh: '將是' } },
+                        { id_verbi: 'v7_18', terminus: 'appetitus', analysis_morphologicus: '名詞 (appetītus, -ūs)，主格，陽性，單數，第四變格法', significationes: { zh: '戀慕，慾望' } },
+                        { id_verbi: 'v7_19', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，中性，單數', significationes: { zh: '它的' } },
+                        { id_verbi: 'v7_20', terminus: 'tu', analysis_morphologicus: '人稱代名詞 (tū)，主格', significationes: { zh: '你' } },
+                        { id_verbi: 'v7_21', terminus: 'dominaberis', analysis_morphologicus: '動詞 (dominor, dominārī, dominātus sum)，第二人稱單數，直陳式將來時，異相動詞', significationes: { zh: '你必管轄' } },
+                        { id_verbi: 'v7_22', terminus: 'illius', analysis_morphologicus: '指示代名詞 (ille, illa, illud)，屬格，中性，單數', significationes: { zh: '它' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o8',
+                    textus_latinus: "8. Dixitque Cain ad Abel fratrem suum: Egrediamur foras. Cumque essent in agro, consurrexit Cain adversus fratrem suum Abel, et interfecit eum.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 該隱與他兄弟亞伯說話；二人正在田間。該隱起來打他兄弟亞伯，把他殺了。' },
+                    verba: [
+                        { id_verbi: 'v8_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (說) 和 -que (和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v8_2', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v8_3', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '對' } },
+                        { id_verbi: 'v8_4', terminus: 'Abel', analysis_morphologicus: '專有名詞 (Abel)，賓格，陽性，單數 (不變格)', significationes: { zh: '亞伯' } },
+                        { id_verbi: 'v8_5', terminus: 'fratrem', analysis_morphologicus: '名詞 (frāter, frātris)，賓格，陽性，單數，第三變格法', significationes: { zh: '兄弟' } },
+                        { id_verbi: 'v8_6', terminus: 'suum', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v8_7', terminus: 'Egrediamur', analysis_morphologicus: '動詞 (ēgredior, ēgredī, ēgressus sum)，第一人稱複數，虛擬式現在時，異相動詞', significationes: { zh: '我們出去吧' } },
+                        { id_verbi: 'v8_8', terminus: 'foras', analysis_morphologicus: '副詞', significationes: { zh: '到外面' } },
+                        { id_verbi: 'v8_9', terminus: 'Cumque', analysis_morphologicus: '由 cum (當...時候) 和 -que (和) 組成', significationes: { zh: '當他們...' } },
+                        { id_verbi: 'v8_10', terminus: 'essent', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱複數，虛擬式未完成時', significationes: { zh: '在' } },
+                        { id_verbi: 'v8_11', terminus: 'in', analysis_morphologicus: '奪格介詞', significationes: { zh: '在' } },
+                        { id_verbi: 'v8_12', terminus: 'agro', analysis_morphologicus: '名詞 (ager, agrī)，奪格，陽性，單數，第二變格法', significationes: { zh: '田間' } },
+                        { id_verbi: 'v8_13', terminus: 'consurrexit', analysis_morphologicus: '動詞 (cōnsurgō, cōnsurgere, cōnsurrēxī, cōnsurrēctum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '起來' } },
+                        { id_verbi: 'v8_14', terminus: 'adversus', analysis_morphologicus: '賓格介詞', significationes: { zh: '攻擊' } },
+                        { id_verbi: 'v8_15', terminus: 'interfecit', analysis_morphologicus: '動詞 (interficiō, interficere, interfēcī, interfectum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '殺了' } },
+                        { id_verbi: 'v8_16', terminus: 'eum', analysis_morphologicus: '人稱代名詞 (is, ea, id)，賓格，陽性，單數', significationes: { zh: '他' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o9',
+                    textus_latinus: "9. Et ait Dominus ad Cain: Ubi est Abel frater tuus? Qui respondit: Nescio: num custos fratris mei sum ego?",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 主問該隱說：你兄弟亞伯在哪裡？他說：我不知道！我豈是看守我兄弟的嗎？' },
+                    verba: [
+                        { id_verbi: 'v9_1', terminus: 'Et', analysis_morphologicus: '並列連接詞', significationes: { zh: '於是' } },
+                        { id_verbi: 'v9_2', terminus: 'ait', analysis_morphologicus: '動詞 (aiō)，第三人稱單數，直陳式現在時/完成時，不規則動詞', significationes: { zh: '說' } },
+                        { id_verbi: 'v9_3', terminus: 'Dominus', analysis_morphologicus: '名詞 (Dominus, Dominī)，主格，陽性，單數，第二變格法', significationes: { zh: '主' } },
+                        { id_verbi: 'v9_4', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '對' } },
+                        { id_verbi: 'v9_5', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，賓格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v9_6', terminus: 'Ubi', analysis_morphologicus: '疑問副詞', significationes: { zh: '在哪裡？' } },
+                        { id_verbi: 'v9_7', terminus: 'est', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式現在時', significationes: { zh: '是' } },
+                        { id_verbi: 'v9_8', terminus: 'Abel', analysis_morphologicus: '專有名詞 (Abel)，主格，陽性，單數 (不變格)', significationes: { zh: '亞伯' } },
+                        { id_verbi: 'v9_9', terminus: 'frater', analysis_morphologicus: '名詞 (frāter, frātris)，主格，陽性，單數，第三變格法', significationes: { zh: '兄弟' } },
+                        { id_verbi: 'v9_10', terminus: 'tuus', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，主格，陽性，單數', significationes: { zh: '你的' } },
+                        { id_verbi: 'v9_11', terminus: 'Qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v9_12', terminus: 'respondit', analysis_morphologicus: '動詞 (respondeō, respondēre, respondī, respōnsum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '回答' } },
+                        { id_verbi: 'v9_13', terminus: 'Nescio', analysis_morphologicus: '動詞 (nesciō, nescīre, nescīvī, nescītum)，第一人稱單數，直陳式現在時，主動語態', significationes: { zh: '我不知道' } },
+                        { id_verbi: 'v9_14', terminus: 'num', analysis_morphologicus: '疑問詞 (引出預期否定答案的問題)', significationes: { zh: '難道' } },
+                        { id_verbi: 'v9_15', terminus: 'custos', analysis_morphologicus: '名詞 (cūstōs, cūstōdis)，主格，陽性，單數，第三變格法', significationes: { zh: '看守者' } },
+                        { id_verbi: 'v9_16', terminus: 'fratris', analysis_morphologicus: '名詞 (frāter, frātris)，屬格，陽性，單數，第三變格法', significationes: { zh: '兄弟的' } },
+                        { id_verbi: 'v9_17', terminus: 'mei', analysis_morphologicus: '物主形容詞 (meus, mea, meum)，屬格，陽性，單數', significationes: { zh: '我的' } },
+                        { id_verbi: 'v9_18', terminus: 'sum', analysis_morphologicus: '動詞 (sum, esse, fuī)，第一人稱單數，直陳式現在時', significationes: { zh: '我是' } },
+                        { id_verbi: 'v9_19', terminus: 'ego', analysis_morphologicus: '人稱代名詞 (ego)，主格', significationes: { zh: '我' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o10',
+                    textus_latinus: "10. Dixitque ad eum: Quid fecisti? vox sanguinis fratris tui clamat ad me de terra.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 主說：你做了什麼事呢？你兄弟的血的聲音從地裡向我哀告。' },
+                    verba: [
+                        { id_verbi: 'v10_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (說) 和 -que (和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v10_2', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '對' } },
+                        { id_verbi: 'v10_3', terminus: 'eum', analysis_morphologicus: '人稱代名詞 (is, ea, id)，賓格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v10_4', terminus: 'Quid', analysis_morphologicus: '疑問代名詞，賓格，中性，單數', significationes: { zh: '什麼？' } },
+                        { id_verbi: 'v10_5', terminus: 'fecisti', analysis_morphologicus: '動詞 (faciō, facere, fēcī, factum)，第二人稱單數，直陳式完成時，主動語態', significationes: { zh: '你做了' } },
+                        { id_verbi: 'v10_6', terminus: 'vox', analysis_morphologicus: '名詞 (vōx, vōcis)，主格，陰性，單數，第三變格法', significationes: { zh: '聲音' } },
+                        { id_verbi: 'v10_7', terminus: 'sanguinis', analysis_morphologicus: '名詞 (sanguis, sanguinis)，屬格，陽性，單數，第三變格法', significationes: { zh: '血的' } },
+                        { id_verbi: 'v10_8', terminus: 'fratris', analysis_morphologicus: '名詞 (frāter, frātris)，屬格，陽性，單數，第三變格法', significationes: { zh: '兄弟的' } },
+                        { id_verbi: 'v10_9', terminus: 'tui', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，屬格，陽性，單數', significationes: { zh: '你的' } },
+                        { id_verbi: 'v10_10', terminus: 'clamat', analysis_morphologicus: '動詞 (clāmō, clāmāre, clāmāvī, clāmātum)，第三人稱單數，直陳式現在時，主動語態', significationes: { zh: '呼喊' } },
+                        { id_verbi: 'v10_11', terminus: 'me', analysis_morphologicus: '人稱代名詞 (ego)，賓格', significationes: { zh: '我' } },
+                        { id_verbi: 'v10_12', terminus: 'de', analysis_morphologicus: '奪格介詞', significationes: { zh: '從' } },
+                        { id_verbi: 'v10_13', terminus: 'terra', analysis_morphologicus: '名詞 (terra, terrae)，奪格，陰性，單數，第一變格法', significationes: { zh: '地' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o11',
+                    textus_latinus: "11. Nunc igitur maledictus eris super terram, quae aperuit os suum, et suscepit sanguinem fratris tui de manu tua.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 現在你必從這地受咒詛。這地開了口，從你手裡接受你兄弟的血。' },
+                    verba: [
+                        { id_verbi: 'v11_1', terminus: 'Nunc', analysis_morphologicus: '副詞', significationes: { zh: '現在' } },
+                        { id_verbi: 'v11_2', terminus: 'igitur', analysis_morphologicus: '推論連接詞', significationes: { zh: '所以' } },
+                        { id_verbi: 'v11_3', terminus: 'maledictus', analysis_morphologicus: '形容詞 (maledictus, -a, -um)，主格，陽性，單數', significationes: { zh: '被詛咒的' } },
+                        { id_verbi: 'v11_4', terminus: 'eris', analysis_morphologicus: '動詞 (sum, esse, fuī)，第二人稱單數，直陳式將來時', significationes: { zh: '你將是' } },
+                        { id_verbi: 'v11_5', terminus: 'super', analysis_morphologicus: '賓格介詞', significationes: { zh: '在...之上' } },
+                        { id_verbi: 'v11_6', terminus: 'terram', analysis_morphologicus: '名詞 (terra, terrae)，賓格，陰性，單數，第一變格法', significationes: { zh: '地' } },
+                        { id_verbi: 'v11_7', terminus: 'quae', analysis_morphologicus: '關係代名詞，主格，陰性，單數', significationes: { zh: '它' } },
+                        { id_verbi: 'v11_8', terminus: 'aperuit', analysis_morphologicus: '動詞 (aperiō, aperīre, aperuī, apertum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '開了' } },
+                        { id_verbi: 'v11_9', terminus: 'os', analysis_morphologicus: '名詞 (ōs, ōris)，賓格，中性，單數，第三變格法', significationes: { zh: '口' } },
+                        { id_verbi: 'v11_10', terminus: 'suum', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，中性，單數', significationes: { zh: '它的' } },
+                        { id_verbi: 'v11_11', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '並且' } },
+                        { id_verbi: 'v11_12', terminus: 'suscepit', analysis_morphologicus: '動詞 (suscipiō, suscipere, suscēpī, susceptum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '接受了' } },
+                        { id_verbi: 'v11_13', terminus: 'sanguinem', analysis_morphologicus: '名詞 (sanguis, sanguinis)，賓格，陽性，單數，第三變格法', significationes: { zh: '血' } },
+                        { id_verbi: 'v11_14', terminus: 'fratris', analysis_morphologicus: '名詞 (frāter, frātris)，屬格，陽性，單數，第三變格法', significationes: { zh: '兄弟的' } },
+                        { id_verbi: 'v11_15', terminus: 'tui', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，屬格，陽性，單數', significationes: { zh: '你的' } },
+                        { id_verbi: 'v11_16', terminus: 'de', analysis_morphologicus: '奪格介詞', significationes: { zh: '從' } },
+                        { id_verbi: 'v11_17', terminus: 'manu', analysis_morphologicus: '名詞 (manus, manūs)，奪格，陰性，單數，第四變格法', significationes: { zh: '手' } },
+                        { id_verbi: 'v11_18', terminus: 'tua', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，奪格，陰性，單數', significationes: { zh: '你的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o12',
+                    textus_latinus: "12. Cum operatus fueris eam, non dabit tibi fructus suos: vagus et profugus eris super terram.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 你種地，地不再給你效力；你必流離飄蕩在地上。' },
+                    verba: [
+                        { id_verbi: 'v12_1', terminus: 'Cum', analysis_morphologicus: '連接詞', significationes: { zh: '當你...' } },
+                        { id_verbi: 'v12_2', terminus: 'operatus fueris', analysis_morphologicus: '動詞 (operor, operārī, operātus sum)，第二人稱單數，直陳式將來完成時，異相動詞', significationes: { zh: '耕種' } },
+                        { id_verbi: 'v12_3', terminus: 'eam', analysis_morphologicus: '人稱代名詞 (is, ea, id)，賓格，陰性，單數', significationes: { zh: '它' } },
+                        { id_verbi: 'v12_4', terminus: 'non', analysis_morphologicus: '否定副詞', significationes: { zh: '不' } },
+                        { id_verbi: 'v12_5', terminus: 'dabit', analysis_morphologicus: '動詞 (dō, dare, dedī, datum)，第三人稱單數，直陳式將來時，主動語態', significationes: { zh: '將給予' } },
+                        { id_verbi: 'v12_6', terminus: 'tibi', analysis_morphologicus: '人稱代名詞 (tū)，與格', significationes: { zh: '給你' } },
+                        { id_verbi: 'v12_7', terminus: 'fructus', analysis_morphologicus: '名詞 (frūctus, frūctūs)，賓格，陽性，複數，第四變格法', significationes: { zh: '果實' } },
+                        { id_verbi: 'v12_8', terminus: 'suos', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，陽性，複數', significationes: { zh: '它的' } },
+                        { id_verbi: 'v12_9', terminus: 'vagus', analysis_morphologicus: '形容詞 (vagus, -a, -um)，主格，陽性，單數', significationes: { zh: '流離的' } },
+                        { id_verbi: 'v12_10', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v12_11', terminus: 'profugus', analysis_morphologicus: '形容詞 (profugus, -a, -um)，主格，陽性，單數', significationes: { zh: '飄蕩的' } },
+                        { id_verbi: 'v12_12', terminus: 'eris', analysis_morphologicus: '動詞 (sum, esse, fuī)，第二人稱單數，直陳式將來時', significationes: { zh: '你將是' } },
+                        { id_verbi: 'v12_13', terminus: 'super', analysis_morphologicus: '賓格介詞', significationes: { zh: '在...上' } },
+                        { id_verbi: 'v12_14', terminus: 'terram', analysis_morphologicus: '名詞 (terra, terrae)，賓格，陰性，單數，第一變格法', significationes: { zh: '地' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o13',
+                    textus_latinus: "13. Dixitque Cain ad Dominum: Major est iniquitas mea, quam ut veniam merear.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 該隱對主說：我的刑罰太重，過於我所能當的。' },
+                    verba: [
+                        { id_verbi: 'v13_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (說) 和 -que (和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v13_2', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v13_3', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '對' } },
+                        { id_verbi: 'v13_4', terminus: 'Dominum', analysis_morphologicus: '名詞 (Dominus, Dominī)，賓格，陽性，單數，第二變格法', significationes: { zh: '主' } },
+                        { id_verbi: 'v13_5', terminus: 'Major', analysis_morphologicus: '形容詞比較級 (māgnus)，主格，陰性，單數', significationes: { zh: '更大' } },
+                        { id_verbi: 'v13_6', terminus: 'est', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式現在時', significationes: { zh: '是' } },
+                        { id_verbi: 'v13_7', terminus: 'iniquitas', analysis_morphologicus: '名詞 (inīquitās, inīquitātis)，主格，陰性，單數，第三變格法', significationes: { zh: '罪孽' } },
+                        { id_verbi: 'v13_8', terminus: 'mea', analysis_morphologicus: '物主形容詞 (meus, mea, meum)，主格，陰性，單數', significationes: { zh: '我的' } },
+                        { id_verbi: 'v13_9', terminus: 'quam', analysis_morphologicus: '連接詞', significationes: { zh: '比...' } },
+                        { id_verbi: 'v13_10', terminus: 'ut', analysis_morphologicus: '連接詞', significationes: { zh: '以致於' } },
+                        { id_verbi: 'v13_11', terminus: 'veniam', analysis_morphologicus: '名詞 (venia, veniae)，賓格，陰性，單數，第一變格法', significationes: { zh: '赦免' } },
+                        { id_verbi: 'v13_12', terminus: 'merear', analysis_morphologicus: '動詞 (mereor, merērī, meritus sum)，第一人稱單數，虛擬式現在時，異相動詞', significationes: { zh: '我能得到' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o14',
+                    textus_latinus: "14. Ecce ejicis me hodie a facie terrae, et a facie tua abscondar, et ero vagus et profugus in terra: omnis igitur qui invenerit me, occidet me.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 你如今趕逐我離開這地，以致不見你面；我必流離飄蕩在地上，凡遇見我的必殺我。' },
+                    verba: [
+                        { id_verbi: 'v14_1', terminus: 'Ecce', analysis_morphologicus: '感嘆詞', significationes: { zh: '看哪' } },
+                        { id_verbi: 'v14_2', terminus: 'ejicis', analysis_morphologicus: '動詞 (ēiciō, ēicere, ēiēcī, ēiectum)，第二人稱單數，直陳式現在時，主動語態', significationes: { zh: '你驅逐' } },
+                        { id_verbi: 'v14_3', terminus: 'me', analysis_morphologicus: '人稱代名詞 (ego)，賓格', significationes: { zh: '我' } },
+                        { id_verbi: 'v14_4', terminus: 'hodie', analysis_morphologicus: '副詞', significationes: { zh: '今天' } },
+                        { id_verbi: 'v14_5', terminus: 'a', analysis_morphologicus: '奪格介詞', significationes: { zh: '從' } },
+                        { id_verbi: 'v14_6', terminus: 'facie', analysis_morphologicus: '名詞 (faciēs, faciēī)，奪格，陰性，單數，第五變格法', significationes: { zh: '面' } },
+                        { id_verbi: 'v14_7', terminus: 'terrae', analysis_morphologicus: '名詞 (terra, terrae)，屬格，陰性，單數，第一變格法', significationes: { zh: '地的' } },
+                        { id_verbi: 'v14_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '並且' } },
+                        { id_verbi: 'v14_9', terminus: 'tua', analysis_morphologicus: '物主形容詞 (tuus, tua, tuum)，奪格，陰性，單數', significationes: { zh: '你的' } },
+                        { id_verbi: 'v14_10', terminus: 'abscondar', analysis_morphologicus: '動詞 (abscondō, abscondere, abscondī, absconditum)，第一人稱單數，直陳式將來時，被動語態', significationes: { zh: '我將被隱藏' } },
+                        { id_verbi: 'v14_11', terminus: 'ero', analysis_morphologicus: '動詞 (sum, esse, fuī)，第一人稱單數，直陳式將來時', significationes: { zh: '我將是' } },
+                        { id_verbi: 'v14_12', terminus: 'vagus', analysis_morphologicus: '形容詞 (vagus, -a, -um)，主格，陽性，單數', significationes: { zh: '流離的' } },
+                        { id_verbi: 'v14_13', terminus: 'profugus', analysis_morphologicus: '形容詞 (profugus, -a, -um)，主格，陽性，單數', significationes: { zh: '飄蕩的' } },
+                        { id_verbi: 'v14_14', terminus: 'in', analysis_morphologicus: '奪格介詞', significationes: { zh: '在' } },
+                        { id_verbi: 'v14_15', terminus: 'terra', analysis_morphologicus: '名詞 (terra, terrae)，奪格，陰性，單數，第一變格法', significationes: { zh: '地上' } },
+                        { id_verbi: 'v14_16', terminus: 'omnis', analysis_morphologicus: '形容詞 (omnis, omne)，主格，陽性，單數', significationes: { zh: '凡' } },
+                        { id_verbi: 'v14_17', terminus: 'igitur', analysis_morphologicus: '推論連接詞', significationes: { zh: '所以' } },
+                        { id_verbi: 'v14_18', terminus: 'qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '誰' } },
+                        { id_verbi: 'v14_19', terminus: 'invenerit', analysis_morphologicus: '動詞 (inveniō, invenīre, invēnī, inventum)，第三人稱單數，直陳式將來完成時，主動語態', significationes: { zh: '遇見' } },
+                        { id_verbi: 'v14_20', terminus: 'occidet', analysis_morphologicus: '動詞 (occīdō, occīdere, occīdī, occīsum)，第三人稱單數，直陳式將來時，主動語態', significationes: { zh: '將殺' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o15',
+                    textus_latinus: "15. Dixitque ei Dominus: Nequaquam ita fiet: sed omnis qui occiderit Cain, septuplum punietur. Posuitque Dominus Cain signum, ut non interficeret eum omnis qui invenisset eum.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 主對他說：絕不如此；凡殺該隱的，必遭報七倍。主就給該隱立一個記號，免得人遇見他就殺他。' },
+                    verba: [
+                        { id_verbi: 'v15_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (說) 和 -que (和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v15_2', terminus: 'ei', analysis_morphologicus: '人稱代名詞 (is, ea, id)，與格，陽性，單數', significationes: { zh: '對他' } },
+                        { id_verbi: 'v15_3', terminus: 'Dominus', analysis_morphologicus: '名詞 (Dominus, Dominī)，主格，陽性，單數，第二變格法', significationes: { zh: '主' } },
+                        { id_verbi: 'v15_4', terminus: 'Nequaquam', analysis_morphologicus: '副詞', significationes: { zh: '絕不' } },
+                        { id_verbi: 'v15_5', terminus: 'ita', analysis_morphologicus: '副詞', significationes: { zh: '如此' } },
+                        { id_verbi: 'v15_6', terminus: 'fiet', analysis_morphologicus: '動詞 (fīō, fierī, factus sum)，第三人稱單數，直陳式將來時', significationes: { zh: '將會發生' } },
+                        { id_verbi: 'v15_7', terminus: 'sed', analysis_morphologicus: '轉折連接詞', significationes: { zh: '但' } },
+                        { id_verbi: 'v15_8', terminus: 'omnis', analysis_morphologicus: '形容詞 (omnis, omne)，主格，陽性，單數', significationes: { zh: '凡' } },
+                        { id_verbi: 'v15_9', terminus: 'qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '誰' } },
+                        { id_verbi: 'v15_10', terminus: 'occiderit', analysis_morphologicus: '動詞 (occīdō, occīdere, occīdī, occīsum)，第三人稱單數，直陳式將來完成時，主動語態', significationes: { zh: '殺' } },
+                        { id_verbi: 'v15_11', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，賓格/與格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v15_12', terminus: 'septuplum', analysis_morphologicus: '副詞', significationes: { zh: '七倍地' } },
+                        { id_verbi: 'v15_13', terminus: 'punietur', analysis_morphologicus: '動詞 (pūniō, pūnīre, pūnīvī, pūnītum)，第三人稱單數，直陳式將來時，被動語態', significationes: { zh: '將被懲罰' } },
+                        { id_verbi: 'v15_14', terminus: 'Posuitque', analysis_morphologicus: '由 posuit (動詞 pōnō 的第三人稱單數完成時 - 立下) 和 -que (和) 組成', significationes: { zh: '就立下' } },
+                        { id_verbi: 'v15_15', terminus: 'signum', analysis_morphologicus: '名詞 (signum, -ī)，賓格，中性，單數，第二變格法', significationes: { zh: '一個記號' } },
+                        { id_verbi: 'v15_16', terminus: 'ut', analysis_morphologicus: '連接詞', significationes: { zh: '以致' } },
+                        { id_verbi: 'v15_17', terminus: 'non', analysis_morphologicus: '否定副詞', significationes: { zh: '不' } },
+                        { id_verbi: 'v15_18', terminus: 'interficeret', analysis_morphologicus: '動詞 (interficiō, interficere, interfēcī, interfectum)，第三人稱單數，虛擬式未完成時，主動語態', significationes: { zh: '殺' } },
+                        { id_verbi: 'v15_19', terminus: 'eum', analysis_morphologicus: '人稱代名詞 (is, ea, id)，賓格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v15_20', terminus: 'invenisset', analysis_morphologicus: '動詞 (inveniō, invenīre, invēnī, inventum)，第三人稱單數，虛擬式過去完成時，主動語態', significationes: { zh: '遇見' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o16',
+                    textus_latinus: "16. Egressusque Cain a facie Domini, habitavit profugus in terra ad orientalem plagam Eden.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 於是該隱離開主的面，去住在伊甸東邊挪得之地。' },
+                    verba: [
+                        { id_verbi: 'v16_1', terminus: 'Egressusque', analysis_morphologicus: '由 ēgressus (動詞 ēgredior 的完成分詞 - 離開) 和 -que (和) 組成', significationes: { zh: '就離開' } },
+                        { id_verbi: 'v16_2', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v16_3', terminus: 'a', analysis_morphologicus: '奪格介詞', significationes: { zh: '從' } },
+                        { id_verbi: 'v16_4', terminus: 'facie', analysis_morphologicus: '名詞 (faciēs, faciēī)，奪格，陰性，單數，第五變格法', significationes: { zh: '面' } },
+                        { id_verbi: 'v16_5', terminus: 'Domini', analysis_morphologicus: '名詞 (Dominus, Dominī)，屬格，陽性，單數，第二變格法', significationes: { zh: '主的' } },
+                        { id_verbi: 'v16_6', terminus: 'habitavit', analysis_morphologicus: '動詞 (habitō, habitāre, habitāvī, habitātum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '居住' } },
+                        { id_verbi: 'v16_7', terminus: 'profugus', analysis_morphologicus: '形容詞 (profugus, -a, -um)，主格，陽性，單數', significationes: { zh: '飄蕩的' } },
+                        { id_verbi: 'v16_8', terminus: 'in', analysis_morphologicus: '奪格介詞', significationes: { zh: '在' } },
+                        { id_verbi: 'v16_9', terminus: 'terra', analysis_morphologicus: '名詞 (terra, terrae)，奪格，陰性，單數，第一變格法', significationes: { zh: '地' } },
+                        { id_verbi: 'v16_10', terminus: 'ad', analysis_morphologicus: '賓格介詞', significationes: { zh: '在...方向' } },
+                        { id_verbi: 'v16_11', terminus: 'orientalem', analysis_morphologicus: '形容詞 (orientālis, -e)，賓格，陰性，單數', significationes: { zh: '東邊的' } },
+                        { id_verbi: 'v16_12', terminus: 'plagam', analysis_morphologicus: '名詞 (plaga, -ae)，賓格，陰性，單數，第一變格法', significationes: { zh: '地區' } },
+                        { id_verbi: 'v16_13', terminus: 'Eden', analysis_morphologicus: '專有名詞 (Eden)，屬格 (不變格)', significationes: { zh: '伊甸的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o17',
+                    textus_latinus: "17. Cognovit autem Cain uxorem suam, quae concepit, et peperit Henoch: et aedificavit civitatem, vocavitque nomen ejus ex nomine filii sui, Henoch.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 該隱與妻子同房，他妻子就懷孕，生了以諾。該隱建造了一座城，就按著他兒子的名叫那城為以諾。' },
+                    verba: [
+                        { id_verbi: 'v17_1', terminus: 'Cognovit', analysis_morphologicus: '動詞 (cognōscō, cognōscere, cognōvī, cognitum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '同房' } },
+                        { id_verbi: 'v17_2', terminus: 'autem', analysis_morphologicus: '轉折連接詞', significationes: { zh: '又' } },
+                        { id_verbi: 'v17_3', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } },
+                        { id_verbi: 'v17_4', terminus: 'uxorem', analysis_morphologicus: '名詞 (uxor, uxōris)，賓格，陰性，單數，第三變格法', significationes: { zh: '妻子' } },
+                        { id_verbi: 'v17_5', terminus: 'suam', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，陰性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v17_6', terminus: 'quae', analysis_morphologicus: '關係代名詞，主格，陰性，單數', significationes: { zh: '她' } },
+                        { id_verbi: 'v17_7', terminus: 'concepit', analysis_morphologicus: '動詞 (concipiō, concipere, concēpī, conceptum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '懷孕' } },
+                        { id_verbi: 'v17_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '並且' } },
+                        { id_verbi: 'v17_9', terminus: 'peperit', analysis_morphologicus: '動詞 (pariō, parere, peperī, partum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生下' } },
+                        { id_verbi: 'v17_10', terminus: 'Henoch', analysis_morphologicus: '專有名詞 (Henoch)，賓格/不變格，陽性，單數', significationes: { zh: '以諾' } },
+                        { id_verbi: 'v17_11', terminus: 'aedificavit', analysis_morphologicus: '動詞 (aedificō, aedificāre, aedificāvī, aedificātum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '建造了' } },
+                        { id_verbi: 'v17_12', terminus: 'civitatem', analysis_morphologicus: '名詞 (cīvitās, cīvitātis)，賓格，陰性，單數，第三變格法', significationes: { zh: '一座城' } },
+                        { id_verbi: 'v17_13', terminus: 'vocavitque', analysis_morphologicus: '由 vocāvit (動詞 vocō 的第三人稱單數完成時 - 命名) 和 -que (和) 組成', significationes: { zh: '就命名' } },
+                        { id_verbi: 'v17_14', terminus: 'nomen', analysis_morphologicus: '名詞 (nōmen, nōminis)，賓格/奪格，中性，單數，第三變格法', significationes: { zh: '名字' } },
+                        { id_verbi: 'v17_15', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陰性，單數', significationes: { zh: '它的' } },
+                        { id_verbi: 'v17_16', terminus: 'ex', analysis_morphologicus: '奪格介詞', significationes: { zh: '照著' } },
+                        { id_verbi: 'v17_17', terminus: 'filii', analysis_morphologicus: '名詞 (fīlius, fīliī)，屬格，陽性，單數，第二變格法', significationes: { zh: '兒子的' } },
+                        { id_verbi: 'v17_18', terminus: 'sui', analysis_morphologicus: '物主代名詞 (suus, sua, suum)，屬格，陽性，單數', significationes: { zh: '他的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o18',
+                    textus_latinus: "18. Porro Henoch genuit Irad, et Irad genuit Maviael, et Maviael genuit Mathusael, et Mathusael genuit Lamech.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 以諾生以拿；以拿生米戶雅利；米戶雅利生瑪土撒利；瑪土撒利生拉麥。' },
+                    verba: [
+                        { id_verbi: 'v18_1', terminus: 'Porro', analysis_morphologicus: '副詞', significationes: { zh: '然後' } },
+                        { id_verbi: 'v18_2', terminus: 'Henoch', analysis_morphologicus: '專有名詞 (Henoch)，主格，陽性，單數 (不變格)', significationes: { zh: '以諾' } },
+                        { id_verbi: 'v18_3', terminus: 'genuit', analysis_morphologicus: '動詞 (gignō, gignere, genuī, genitum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生了' } },
+                        { id_verbi: 'v18_4', terminus: 'Irad', analysis_morphologicus: '專有名詞 (Irad)，賓格/主格，陽性，單數 (不變格)', significationes: { zh: '以拿' } },
+                        { id_verbi: 'v18_5', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v18_6', terminus: 'Maviael', analysis_morphologicus: '專有名詞 (Maviael)，賓格/主格，陽性，單數 (不變格)', significationes: { zh: '米戶雅利' } },
+                        { id_verbi: 'v18_7', terminus: 'Mathusael', analysis_morphologicus: '專有名詞 (Mathusael)，賓格/主格，陽性，單數 (不變格)', significationes: { zh: '瑪土撒利' } },
+                        { id_verbi: 'v18_8', terminus: 'Lamech', analysis_morphologicus: '專有名詞 (Lamech)，賓格，陽性，單數 (不變格)', significationes: { zh: '拉麥' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o19',
+                    textus_latinus: "19. Qui accepit duas uxores, nomen uni Ada, et nomen alteri Sella.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 拉麥娶了兩個妻：一個名叫亞大，一個名叫洗拉。' },
+                    verba: [
+                        { id_verbi: 'v19_1', terminus: 'Qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v19_2', terminus: 'accepit', analysis_morphologicus: '動詞 (accipiō, accipere, accēpī, acceptum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '娶了' } },
+                        { id_verbi: 'v19_3', terminus: 'duas', analysis_morphologicus: '數詞 (duo, duae, duo)，賓格，陰性，複數', significationes: { zh: '兩個' } },
+                        { id_verbi: 'v19_4', terminus: 'uxores', analysis_morphologicus: '名詞 (uxor, uxōris)，賓格，陰性，複數，第三變格法', significationes: { zh: '妻子' } },
+                        { id_verbi: 'v19_5', terminus: 'nomen', analysis_morphologicus: '名詞 (nōmen, nōminis)，主格，中性，單數，第三變格法', significationes: { zh: '名字' } },
+                        { id_verbi: 'v19_6', terminus: 'uni', analysis_morphologicus: '數詞 (ūnus, ūna, ūnum)，與格，陰性，單數', significationes: { zh: '給一個的' } },
+                        { id_verbi: 'v19_7', terminus: 'Ada', analysis_morphologicus: '專有名詞 (Ada, Adae)，主格，陰性，單數，第一變格法', significationes: { zh: '亞大' } },
+                        { id_verbi: 'v19_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v19_9', terminus: 'alteri', analysis_morphologicus: '形容詞 (alter, altera, alterum)，與格，陰性，單數', significationes: { zh: '給另一個的' } },
+                        { id_verbi: 'v19_10', terminus: 'Sella', analysis_morphologicus: '專有名詞 (Sella, Sellae)，主格，陰性，單數，第一變格法', significationes: { zh: '洗拉' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o20',
+                    textus_latinus: "20. Genuitque Ada Jabel, qui fuit pater habitantium in tentoriis, atque pastorum.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 亞大生雅八；雅八就是住帳棚、牧養牲畜之人的祖師。' },
+                    verba: [
+                        { id_verbi: 'v20_1', terminus: 'Genuitque', analysis_morphologicus: '由 genuit (生了) 和 -que (和) 組成', significationes: { zh: '就生了' } },
+                        { id_verbi: 'v20_2', terminus: 'Ada', analysis_morphologicus: '專有名詞 (Ada, Adae)，主格，陰性，單數，第一變格法', significationes: { zh: '亞大' } },
+                        { id_verbi: 'v20_3', terminus: 'Jabel', analysis_morphologicus: '專有名詞 (Jabel)，賓格，陽性，單數 (不變格)', significationes: { zh: '雅八' } },
+                        { id_verbi: 'v20_4', terminus: 'qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v20_5', terminus: 'fuit', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式完成時', significationes: { zh: '是' } },
+                        { id_verbi: 'v20_6', terminus: 'pater', analysis_morphologicus: '名詞 (pater, patris)，主格，陽性，單數，第三變格法', significationes: { zh: '祖師' } },
+                        { id_verbi: 'v20_7', terminus: 'habitantium', analysis_morphologicus: '動詞 (habitō, habitāre) 現在分詞，屬格，陽性，複數', significationes: { zh: '居住者的' } },
+                        { id_verbi: 'v20_8', terminus: 'in', analysis_morphologicus: '奪格介詞', significationes: { zh: '在' } },
+                        { id_verbi: 'v20_9', terminus: 'tentoriis', analysis_morphologicus: '名詞 (tentōrium, -ī)，奪格，中性，複數，第二變格法', significationes: { zh: '帳棚' } },
+                        { id_verbi: 'v20_10', terminus: 'atque', analysis_morphologicus: '並列連接詞', significationes: { zh: '以及' } },
+                        { id_verbi: 'v20_11', terminus: 'pastorum', analysis_morphologicus: '名詞 (pāstor, pāstōris)，屬格，陽性，複數，第三變格法', significationes: { zh: '牧人的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o21',
+                    textus_latinus: "21. Et nomen fratris ejus Jubal: ipse fuit pater canentium cithara et organo.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 雅八的兄弟名叫猶八；他是一切彈琴吹簫之人的祖師。' },
+                    verba: [
+                        { id_verbi: 'v21_1', terminus: 'Et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v21_2', terminus: 'nomen', analysis_morphologicus: '名詞 (nōmen, nōminis)，主格，中性，單數，第三變格法', significationes: { zh: '名字' } },
+                        { id_verbi: 'v21_3', terminus: 'fratris', analysis_morphologicus: '名詞 (frāter, frātris)，屬格，陽性，單數，第三變格法', significationes: { zh: '兄弟的' } },
+                        { id_verbi: 'v21_4', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v21_5', terminus: 'Jubal', analysis_morphologicus: '專有名詞 (Jubal)，主格，陽性，單數 (不變格)', significationes: { zh: '猶八' } },
+                        { id_verbi: 'v21_6', terminus: 'ipse', analysis_morphologicus: '強調代名詞，主格，陽性，單數', significationes: { zh: '他自己' } },
+                        { id_verbi: 'v21_7', terminus: 'fuit', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式完成時', significationes: { zh: '是' } },
+                        { id_verbi: 'v21_8', terminus: 'pater', analysis_morphologicus: '名詞 (pater, patris)，主格，陽性，單數，第三變格法', significationes: { zh: '祖師' } },
+                        { id_verbi: 'v21_9', terminus: 'canentium', analysis_morphologicus: '動詞 (canō, canere) 現在分詞，屬格，陽性，複數', significationes: { zh: '彈奏者的' } },
+                        { id_verbi: 'v21_10', terminus: 'cithara', analysis_morphologicus: '名詞 (cithara, -ae)，奪格，陰性，單數，第一變格法', significationes: { zh: '用琴' } },
+                        { id_verbi: 'v21_11', terminus: 'organo', analysis_morphologicus: '名詞 (organum, -ī)，奪格，中性，單數，第二變格法', significationes: { zh: '用簫' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o22',
+                    textus_latinus: "22. Sella quoque genuit Tubalcain, qui fuit malleator et faber in cuncta opera aeris et ferri. Soror vero Tubalcain, Noema.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 洗拉又生了土八該隱；他是打造各樣銅鐵利器的。土八該隱的妹妹是拿瑪。' },
+                    verba: [
+                        { id_verbi: 'v22_1', terminus: 'Sella', analysis_morphologicus: '專有名詞 (Sella, Sellae)，主格，陰性，單數，第一變格法', significationes: { zh: '洗拉' } },
+                        { id_verbi: 'v22_2', terminus: 'quoque', analysis_morphologicus: '副詞', significationes: { zh: '也' } },
+                        { id_verbi: 'v22_3', terminus: 'genuit', analysis_morphologicus: '動詞 (gignō, gignere, genuī, genitum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生了' } },
+                        { id_verbi: 'v22_4', terminus: 'Tubalcain', analysis_morphologicus: '專有名詞 (Tubalcain)，賓格/屬格，陽性，單數 (不變格)', significationes: { zh: '土八該隱' } },
+                        { id_verbi: 'v22_5', terminus: 'qui', analysis_morphologicus: '關係代名詞，主格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v22_6', terminus: 'fuit', analysis_morphologicus: '動詞 (sum, esse, fuī)，第三人稱單數，直陳式完成時', significationes: { zh: '是' } },
+                        { id_verbi: 'v22_7', terminus: 'malleator', analysis_morphologicus: '名詞 (malleātor, malleātōris)，主格，陽性，單數，第三變格法', significationes: { zh: '錘工' } },
+                        { id_verbi: 'v22_8', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v22_9', terminus: 'faber', analysis_morphologicus: '名詞 (faber, fabrī)，主格，陽性，單數，第二變格法', significationes: { zh: '工匠' } },
+                        { id_verbi: 'v22_10', terminus: 'in', analysis_morphologicus: '賓格介詞', significationes: { zh: '在...方面' } },
+                        { id_verbi: 'v22_11', terminus: 'cuncta', analysis_morphologicus: '形容詞 (cunctus, -a, -um)，賓格，中性，複數', significationes: { zh: '一切' } },
+                        { id_verbi: 'v22_12', terminus: 'opera', analysis_morphologicus: '名詞 (opus, operis)，賓格，中性，複數，第三變格法', significationes: { zh: '工作' } },
+                        { id_verbi: 'v22_13', terminus: 'aeris', analysis_morphologicus: '名詞 (aes, aeris)，屬格，中性，單數，第三變格法', significationes: { zh: '銅的' } },
+                        { id_verbi: 'v22_14', terminus: 'ferri', analysis_morphologicus: '名詞 (ferrum, -ī)，屬格，中性，單數，第二變格法', significationes: { zh: '鐵的' } },
+                        { id_verbi: 'v22_15', terminus: 'Soror', analysis_morphologicus: '名詞 (soror, sorōris)，主格，陰性，單數，第三變格法', significationes: { zh: '妹妹' } },
+                        { id_verbi: 'v22_16', terminus: 'vero', analysis_morphologicus: '副詞', significationes: { zh: '又' } },
+                        { id_verbi: 'v22_17', terminus: 'Noema', analysis_morphologicus: '專有名詞 (Noema, Noemae)，主格，陰性，單數 (不變格)', significationes: { zh: '拿瑪' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o23',
+                    textus_latinus: "23. Dixitque Lamech uxoribus suis Adae et Sellae: Audite vocem meam, uxores Lamech; auscultate sermonem meum: quoniam occidi virum in vulnus meum, et adolescentulum in livorem meum.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 拉麥對他兩個妻子說：亞大、洗拉，聽我的聲音；拉麥的妻子，細聽我的話語：壯年人傷我，我把他殺了；少年人損我，我把他害了。' },
+                    verba: [
+                        { id_verbi: 'v23_1', terminus: 'Dixitque', analysis_morphologicus: '由 dīxit (說) 和 -que (和) 組成', significationes: { zh: '就說' } },
+                        { id_verbi: 'v23_2', terminus: 'Lamech', analysis_morphologicus: '專有名詞 (Lamech)，主格/屬格，陽性，單數 (不變格)', significationes: { zh: '拉麥' } },
+                        { id_verbi: 'v23_3', terminus: 'uxoribus', analysis_morphologicus: '名詞 (uxor, uxōris)，與格，陰性，複數，第三變格法', significationes: { zh: '對妻子們' } },
+                        { id_verbi: 'v23_4', terminus: 'suis', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，與格，陰性，複數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v23_5', terminus: 'Adae', analysis_morphologicus: '專有名詞 (Ada, Adae)，與格，陰性，單數，第一變格法', significationes: { zh: '對亞大' } },
+                        { id_verbi: 'v23_6', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '和' } },
+                        { id_verbi: 'v23_7', terminus: 'Sellae', analysis_morphologicus: '專有名詞 (Sella, Sellae)，與格，陰性，單數，第一變格法', significationes: { zh: '對洗拉' } },
+                        { id_verbi: 'v23_8', terminus: 'Audite', analysis_morphologicus: '動詞 (audiō, audīre, audīvī, audītum)，第二人稱複數，命令式現在時，主動語態', significationes: { zh: '你們聽' } },
+                        { id_verbi: 'v23_9', terminus: 'vocem', analysis_morphologicus: '名詞 (vōx, vōcis)，賓格，陰性，單數，第三變格法', significationes: { zh: '聲音' } },
+                        { id_verbi: 'v23_10', terminus: 'meam', analysis_morphologicus: '物主形容詞 (meus, mea, meum)，賓格，陰性，單數', significationes: { zh: '我的' } },
+                        { id_verbi: 'v23_11', terminus: 'uxores', analysis_morphologicus: '名詞 (uxor, uxōris)，呼格，陰性，複數，第三變格法', significationes: { zh: '妻子們' } },
+                        { id_verbi: 'v23_12', terminus: 'auscultate', analysis_morphologicus: '動詞 (auscultō, auscultāre, auscultāvī, auscultātum)，第二人稱複數，命令式現在時，主動語態', significationes: { zh: '你們聽' } },
+                        { id_verbi: 'v23_13', terminus: 'sermonem', analysis_morphologicus: '名詞 (sermō, sermōnis)，賓格，陽性，單數，第三變格法', significationes: { zh: '話' } },
+                        { id_verbi: 'v23_14', terminus: 'meum', analysis_morphologicus: '物主形容詞 (meus, mea, meum)，賓格，陽性/中性，單數', significationes: { zh: '我的' } },
+                        { id_verbi: 'v23_15', terminus: 'quoniam', analysis_morphologicus: '原因連接詞', significationes: { zh: '因為' } },
+                        { id_verbi: 'v23_16', terminus: 'occidi', analysis_morphologicus: '動詞 (occīdō, occīdere, occīdī, occīsum)，第一人稱單數，直陳式完成時，主動語態', significationes: { zh: '我殺了' } },
+                        { id_verbi: 'v23_17', terminus: 'virum', analysis_morphologicus: '名詞 (vir, virī)，賓格，陽性，單數，第二變格法', significationes: { zh: '一個壯年人' } },
+                        { id_verbi: 'v23_18', terminus: 'in', analysis_morphologicus: '賓格介詞', significationes: { zh: '為了' } },
+                        { id_verbi: 'v23_19', terminus: 'vulnus', analysis_morphologicus: '名詞 (vulnus, vulneris)，賓格，中性，單數，第三變格法', significationes: { zh: '我的傷' } },
+                        { id_verbi: 'v23_20', terminus: 'adolescentulum', analysis_morphologicus: '名詞 (adōlēscentulus, -ī)，賓格，陽性，單數，第二變格法', significationes: { zh: '一個少年人' } },
+                        { id_verbi: 'v23_21', terminus: 'livorem', analysis_morphologicus: '名詞 (līvor, līvōris)，賓格，陽性，單數，第三變格法', significationes: { zh: '我的損' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o24',
+                    textus_latinus: "24. Septuplum ultio dabitur de Cain: de Lamech vero septuagies septies.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 若殺該隱，遭報七倍，殺拉麥，必遭報七十七倍。' },
+                    verba: [
+                        { id_verbi: 'v24_1', terminus: 'Septuplum', analysis_morphologicus: '副詞', significationes: { zh: '七倍' } },
+                        { id_verbi: 'v24_2', terminus: 'ultio', analysis_morphologicus: '名詞 (ultiō, ultiōnis)，主格，陰性，單數，第三變格法', significationes: { zh: '報應' } },
+                        { id_verbi: 'v24_3', terminus: 'dabitur', analysis_morphologicus: '動詞 (dō, dare, dedī, datum)，第三人稱單數，直陳式將來時，被動語態', significationes: { zh: '將被給予' } },
+                        { id_verbi: 'v24_4', terminus: 'de', analysis_morphologicus: '奪格介詞', significationes: { zh: '從...，為...' } },
+                        { id_verbi: 'v24_5', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，奪格，陽性，單數 (不變格)', significationes: { zh: '為該隱' } },
+                        { id_verbi: 'v24_6', terminus: 'Lamech', analysis_morphologicus: '專有名詞 (Lamech)，奪格，陽性，單數 (不變格)', significationes: { zh: '為拉麥' } },
+                        { id_verbi: 'v24_7', terminus: 'vero', analysis_morphologicus: '副詞', significationes: { zh: '然而' } },
+                        { id_verbi: 'v24_8', terminus: 'septuagies', analysis_morphologicus: '數詞副詞', significationes: { zh: '七十次' } },
+                        { id_verbi: 'v24_9', terminus: 'septies', analysis_morphologicus: '數詞副詞', significationes: { zh: '七次' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o25',
+                    textus_latinus: "25. Cognovit quoque adhuc Adam uxorem suam: et peperit filium, vocavitque nomen ejus Seth, dicens: Posuit mihi Deus semen aliud pro Abel, quem occidit Cain.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 亞當又與妻子同房，他就生了一個兒子，起名叫塞特，意思說：神另給我立了一個兒子代替亞伯，因為該隱殺了他。' },
+                    verba: [
+                        { id_verbi: 'v25_1', terminus: 'Cognovit', analysis_morphologicus: '動詞 (cognōscō, cognōscere, cognōvī, cognitum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '同房' } },
+                        { id_verbi: 'v25_2', terminus: 'quoque', analysis_morphologicus: '副詞', significationes: { zh: '又' } },
+                        { id_verbi: 'v25_3', terminus: 'adhuc', analysis_morphologicus: '副詞', significationes: { zh: '還' } },
+                        { id_verbi: 'v25_4', terminus: 'Adam', analysis_morphologicus: '專有名詞 (Adam)，主格，陽性，單數 (不變格)', significationes: { zh: '亞當' } },
+                        { id_verbi: 'v25_5', terminus: 'uxorem', analysis_morphologicus: '名詞 (uxor, uxōris)，賓格，陰性，單數，第三變格法', significationes: { zh: '妻子' } },
+                        { id_verbi: 'v25_6', terminus: 'suam', analysis_morphologicus: '物主形容詞 (suus, sua, suum)，賓格，陰性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v25_7', terminus: 'et', analysis_morphologicus: '並列連接詞', significationes: { zh: '並且' } },
+                        { id_verbi: 'v25_8', terminus: 'peperit', analysis_morphologicus: '動詞 (pariō, parere, peperī, partum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '生了' } },
+                        { id_verbi: 'v25_9', terminus: 'filium', analysis_morphologicus: '名詞 (fīlius, fīliī)，賓格，陽性，單數，第二變格法', significationes: { zh: '一個兒子' } },
+                        { id_verbi: 'v25_10', terminus: 'vocavitque', analysis_morphologicus: '由 vocāvit (命名) 和 -que (和) 組成', significationes: { zh: '就命名' } },
+                        { id_verbi: 'v25_11', terminus: 'nomen', analysis_morphologicus: '名詞 (nōmen, nōminis)，賓格，中性，單數，第三變格法', significationes: { zh: '名字' } },
+                        { id_verbi: 'v25_12', terminus: 'ejus', analysis_morphologicus: '人稱/指示代名詞 (is, ea, id)，屬格，陽性，單數', significationes: { zh: '他的' } },
+                        { id_verbi: 'v25_13', terminus: 'Seth', analysis_morphologicus: '專有名詞 (Seth)，不變格', significationes: { zh: '塞特' } },
+                        { id_verbi: 'v25_14', terminus: 'dicens', analysis_morphologicus: '動詞 (dīcō, dīcere, dīxī, dictum)，現在分詞，主格，陽性，單數', significationes: { zh: '說著' } },
+                        { id_verbi: 'v25_15', terminus: 'Posuit', analysis_morphologicus: '動詞 (pōnō, pōnere, posuī, positum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '立了' } },
+                        { id_verbi: 'v25_16', terminus: 'mihi', analysis_morphologicus: '人稱代名詞 (ego)，與格', significationes: { zh: '給我' } },
+                        { id_verbi: 'v25_17', terminus: 'Deus', analysis_morphologicus: '名詞 (Deus, Deī)，主格，陽性，單數，第二變格法', significationes: { zh: '神' } },
+                        { id_verbi: 'v25_18', terminus: 'semen', analysis_morphologicus: '名詞 (sēmen, sēminis)，賓格，中性，單數，第三變格法', significationes: { zh: '一個後裔' } },
+                        { id_verbi: 'v25_19', terminus: 'aliud', analysis_morphologicus: '形容詞 (alius, alia, aliud)，賓格，中性，單數', significationes: { zh: '另一個' } },
+                        { id_verbi: 'v25_20', terminus: 'pro', analysis_morphologicus: '奪格介詞', significationes: { zh: '代替' } },
+                        { id_verbi: 'v25_21', terminus: 'Abel', analysis_morphologicus: '專有名詞 (Abel)，奪格，陽性，單數 (不變格)', significationes: { zh: '亞伯' } },
+                        { id_verbi: 'v25_22', terminus: 'quem', analysis_morphologicus: '關係代名詞，賓格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v25_23', terminus: 'occidit', analysis_morphologicus: '動詞 (occīdō, occīdere, occīdī, occīsum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '殺了' } },
+                        { id_verbi: 'v25_24', terminus: 'Cain', analysis_morphologicus: '專有名詞 (Cain)，主格，陽性，單數 (不變格)', significationes: { zh: '該隱' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o26',
+                    textus_latinus: "26. Sed et Seth natus est filius, quem vocavit Enos: iste coepit invocare nomen Domini.",
+                    translationes: { zh: '<strong>中文（繁體）</strong>: 塞特也生了一個兒子，起名叫以挪士。那時候，人才求告主的名。' },
+                    verba: [
+                        { id_verbi: 'v26_1', terminus: 'Sed', analysis_morphologicus: '轉折連接詞', significationes: { zh: '但' } },
+                        { id_verbi: 'v26_2', terminus: 'et', analysis_morphologicus: '副詞', significationes: { zh: '也' } },
+                        { id_verbi: 'v26_3', terminus: 'Seth', analysis_morphologicus: '專有名詞 (Seth)，與格，陽性，單數 (不變格)', significationes: { zh: '給塞特' } },
+                        { id_verbi: 'v26_4', terminus: 'natus est', analysis_morphologicus: '動詞 (nāscor, nāscī, nātus sum)，第三人稱單數，直陳式完成時，異相動詞', significationes: { zh: '出生了' } },
+                        { id_verbi: 'v26_5', terminus: 'filius', analysis_morphologicus: '名詞 (fīlius, fīliī)，主格，陽性，單數，第二變格法', significationes: { zh: '一個兒子' } },
+                        { id_verbi: 'v26_6', terminus: 'quem', analysis_morphologicus: '關係代名詞，賓格，陽性，單數', significationes: { zh: '他' } },
+                        { id_verbi: 'v26_7', terminus: 'vocavit', analysis_morphologicus: '動詞 (vocō, vocāre, vocāvī, vocātum)，第三人稱單數，直陳式完成時，主動語態', significationes: { zh: '命名' } },
+                        { id_verbi: 'v26_8', terminus: 'Enos', analysis_morphologicus: '專有名詞 (Enos)，不變格', significationes: { zh: '以挪士' } },
+                        { id_verbi: 'v26_9', terminus: 'iste', analysis_morphologicus: '指示代名詞，主格，陽性，單數', significationes: { zh: '這個人' } },
+                        { id_verbi: 'v26_10', terminus: 'coepit', analysis_morphologicus: '動詞 (coepī, coepisse)，第三人稱單數，直陳式完成時，主動語態 (缺陷動詞)', significationes: { zh: '開始' } },
+                        { id_verbi: 'v26_11', terminus: 'invocare', analysis_morphologicus: '動詞 (invocō, invocāre, invocāvī, invocātum)，不定式現在時，主動語態', significationes: { zh: '求告' } },
+                        { id_verbi: 'v26_12', terminus: 'nomen', analysis_morphologicus: '名詞 (nōmen, nōminis)，賓格，中性，單數，第三變格法', significationes: { zh: '名' } },
+                        { id_verbi: 'v26_13', terminus: 'Domini', analysis_morphologicus: '名詞 (Dominus, Dominī)，屬格，陽性，單數，第二變格法', significationes: { zh: '主的' } }
+                    ]
+                }
+            ]
+        };
+        // =========================================================================================
+        // === FIN DE LA ZONA DE DATOS ===
+        // === El script de abajo ahora maneja la nueva interfaz. ===
+        // =========================================================================================
+
+        const paragrafusContentus = document.getElementById('paragrafus-contentus');
+        const marginaliaContentus = document.getElementById('marginalia-contentus');
+
+        let activumVerbum = null;
+        let activaOratio = null;
+
+        function reddeParagrafum() {
+            paragrafusContentus.innerHTML = '';
+            paragrafus.orationes.forEach(oratio => {
+                const oratioSpan = document.createElement('span');
+                oratioSpan.className = 'oratio block mb-4 p-2 rounded-md';
+                oratioSpan.dataset.oratioId = oratio.id_orationis;
+
+                let textusTemporarius = oratio.textus_latinus;
+                const verbaSorted = [...oratio.verba].sort((a,b) => b.terminus.length - a.terminus.length);
+
+                verbaSorted.forEach(verbum => {
+                    const regex = new RegExp(`\\b(${verbum.terminus.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&')})\\b`, 'g');
+                    const replacement = `<span class="verbum p-1 rounded-md" data-verbum-id="${verbum.id_verbi}">$1</span>`;
+                    textusTemporarius = textusTemporarius.replace(regex, replacement);
+                });
+
+                oratioSpan.innerHTML = textusTemporarius;
+                paragrafusContentus.appendChild(oratioSpan);
+            });
+        }
+        
+        function actualizaMarginalia() {
+            let htmlContentus = '';
+
+            // Sección para análisis morfológico
+            htmlContentus += `
+                <section id="analysis-morphologicus-section" class="mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Análisis Morfológico</h3>
+            `;
+            if (activumVerbum) {
+                htmlContentus += `
+                    <h4 class="text-2xl textum-classicum text-gray-800 mb-4">${activumVerbum.terminus}</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <h5 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Análisis</h5>
+                            <p class="text-gray-700 mt-1">${activumVerbum.analysis_morphologicus}</p>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Significado</h5>
+                            <p class="text-gray-700 mt-1"><strong>中文:</strong> ${activumVerbum.significationes.zh}</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                htmlContentus += `<div class="p-4 bg-stone-200 rounded-md text-gray-600"><p>Seleccione una palabra para ver su análisis.</p></div>`;
+            }
+            htmlContentus += `</section>`;
+
+            // Sección para traducción de la oración, solo si hay una oración activa
+            if (activaOratio) {
+                htmlContentus += `
+                    <hr class="border-stone-300 my-6">
+                    <section id="analysis-orationis-section">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Traducción de la Frase</h3>
+                        <div class="space-y-3">
+                             <p class="text-gray-800 textum-classicum bg-stone-200 p-3 rounded-md">${activaOratio.textus_latinus}</p>
+                             <div class="text-gray-700 mt-2">${activaOratio.translationes.zh}</div>
+                        </div>
+                    </section>
+                `;
+            }
+            
+            marginaliaContentus.innerHTML = htmlContentus;
+        }
+
+        paragrafusContentus.addEventListener('click', (e) => {
+            const verbumTarget = e.target.closest('.verbum');
+            const oratioTarget = e.target.closest('.oratio');
+
+            document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+
+            if (verbumTarget) {
+                e.stopPropagation();
+                
+                const verbumId = verbumTarget.dataset.verbumId;
+                const oratioId = oratioTarget.dataset.oratioId;
+                
+                activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+                activumVerbum = activaOratio.verba.find(v => v.id_verbi === verbumId);
+
+                verbumTarget.classList.add('activus');
+                oratioTarget.classList.add('activus');
+
+            } else if (oratioTarget) {
+                const oratioId = oratioTarget.dataset.oratioId;
+
+                activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+                activumVerbum = null;
+
+                oratioTarget.classList.add('activus');
+            }
+            
+            actualizaMarginalia();
+        });
+
+        // --- Inicialización ---
+        reddeParagrafum();
+        actualizaMarginalia(); // Muestra el estado inicial del panel lateral
+    });
+    </script>
+</body>
+</html>
